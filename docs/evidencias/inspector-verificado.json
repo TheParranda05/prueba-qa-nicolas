@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-13",
+  "tool": "Appium Inspector",
+  "screens": [
+    {
+      "name": "Catálogo",
+      "selectors": [
+        "titleTV (texto no pulsable)",
+        "productIV (imagen pulsable)"
+      ],
+      "screenshot": "docs/evidencias/inspector-catalogo.jpg"
+    },
+    {
+      "name": "Acceso",
+      "selectors": [
+        "nameET",
+        "passwordET",
+        "loginBtn"
+      ],
+      "screenshot": "docs/evidencias/inspector-login.jpg"
+    },
+    {
+      "name": "Detalle del producto",
+      "selectors": [
+        "productTV",
+        "cartBt",
+        "noTV"
+      ],
+      "screenshot": "docs/evidencias/inspector-detalle.jpg"
+    },
+    {
+      "name": "Carrito",
+      "selectors": [
+        "cartTV",
+        "noTV",
+        "removeBt"
+      ],
+      "screenshot": "docs/evidencias/inspector-carrito.jpg"
+    }
+  ]
+}

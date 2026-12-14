@@ -1,0 +1,7 @@
+Appium-Python-Client>=4,<6
+pytest>=8,<10
+requests>=2.32,<3
+jsonschema>=4.23,<5
+python-dotenv>=1,<2
+pytest-html>=4,<5
+confluent-kafka==2.12.0

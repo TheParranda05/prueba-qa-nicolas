@@ -1,0 +1,10 @@
+{
+  "platformName": "Android",
+  "appium:automationName": "UiAutomator2",
+  "appium:deviceName": "QA_AVL",
+  "appium:udid": "emulator-5556",
+  "appium:appPackage": "com.saucelabs.mydemoapp.android",
+  "appium:appActivity": "com.saucelabs.mydemoapp.android.view.activities.SplashActivity",
+  "appium:appWaitActivity": "com.saucelabs.mydemoapp.android.view.activities.*",
+  "appium:noReset": true
+}

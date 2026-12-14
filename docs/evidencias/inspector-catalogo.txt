@@ -1,0 +1,424 @@
+Window: "Appium Inspector", App: Appium Inspector.exe.
+	0 window (ventana) Appium Inspector Secondary Actions: Raise
+		1 pane (panel) (disabled)
+		2 pane (región) Appium Inspector
+			3 pane (región)
+				4 pane (región)
+					5 pane (región)
+						6 pane (región)
+							7 menu bar (barra de menús)
+								8 button (botón) File
+								9 button (botón) Edit ID: view_1
+								10 button (botón) View ID: view_2
+								11 button (botón) Help ID: view_3
+							12 pane (región)
+								13 pane (región)
+									14 document (documento) Appium Inspector Value: file:///C:/Users/Nicolas%20Parra/Documents/chatgpt/computador%20y%20cosas/work/qa/inspector/resources/app.asar/dist/renderer/index.html ID: RootWebArea
+										16 group (grupo)
+											17 group (grupo) ID: root
+												253 button (botón) Press Back Button ID: btnPressBackButton
+													254 image (gráfico)
+												255 button (botón) Press Home Button ID: btnPressHomeButton
+													256 image (gráfico)
+												257 button (botón) Press App Switch Button ID: btnPressAppSwitchButton
+													258 image (gráfico)
+												259 button (botón) Toggle Multi-Display Mode
+													260 image (gráfico)
+												261 button (botón) Toggle Selection of Active Window
+													262 image (gráfico)
+												263 button (botón) Native App Mode
+													264 image (gráfico)
+												265 button (botón) Web/Hybrid App Mode
+													266 image (gráfico)
+												267 button (botón) Refresh Source & Screenshot ID: btnReload
+													268 image (gráfico)
+												269 button (botón) Search for element ID: searchForElement
+													270 image (gráfico)
+												271 button (botón) Start Recording ID: btnStartRecording
+													272 image (gráfico)
+												273 button (botón) Toggle Session Reload Upon Device Disconnect ID: btnEnableRestartSession
+													274 image (gráfico)
+												275 button (botón) Detach from Session ID: btnDetach
+													276 image (gráfico)
+												277 button (botón) Quit Session ID: btnClose
+													278 image (gráfico)
+												279 separator (separador)
+												280 button (botón) Show Element Handles
+													281 image (gráfico)
+												282 button (botón) Select Elements
+													283 image (gráfico)
+												284 button (botón) Tap By Element
+													285 image (gráfico)
+												286 button (botón) Tap/Swipe By Coordinates
+													287 image (gráfico)
+												288 button (botón) Download Screenshot
+													289 image (gráfico)
+												314 group (grupo)
+													315 group (grupo)
+														316 image (Gráfico sin descripción) Para obtener las descripciones de las imágenes, abre el menú contextual. ID: screenshot
+														317 group (grupo)
+														318 group (grupo)
+														319 group (grupo)
+														320 group (grupo)
+														321 group (grupo)
+														322 group (grupo)
+														323 group (grupo)
+														324 group (grupo)
+														325 group (grupo)
+														326 group (grupo)
+														327 group (grupo)
+														328 group (grupo)
+														329 group (grupo)
+														330 group (grupo)
+														331 group (grupo)
+														332 group (grupo)
+														333 group (grupo)
+														334 group (grupo)
+														335 group (grupo)
+														336 group (grupo)
+														337 group (grupo)
+														338 group (grupo)
+														339 group (grupo)
+														340 group (grupo)
+														341 group (grupo)
+														342 group (grupo)
+														343 group (grupo)
+														344 group (grupo)
+														345 group (grupo)
+														346 group (grupo)
+														347 group (grupo)
+														348 group (grupo)
+														349 group (grupo)
+														350 group (grupo)
+														351 group (grupo)
+														352 group (grupo)
+														353 group (grupo)
+														354 group (grupo)
+														355 group (grupo)
+														356 group (grupo)
+														357 group (grupo)
+														358 group (grupo)
+														359 group (grupo)
+														360 group (grupo)
+														361 group (grupo)
+														362 group (grupo)
+														363 group (grupo)
+														364 group (grupo)
+														365 group (grupo)
+														366 group (grupo)
+														367 group (grupo)
+														368 group (grupo)
+														369 group (grupo)
+														370 group (grupo)
+														371 group (grupo)
+														372 group (grupo)
+														373 group (grupo)
+														374 group (grupo)
+														375 group (grupo)
+														376 group (grupo)
+														377 group (grupo)
+														378 group (grupo)
+														379 group (grupo)
+														380 group (grupo)
+														381 group (grupo)
+												291 separator (separador)
+												292 tab (tabulación)
+													293 group (grupo)
+														294 tab item (elemento de la pestaña) (selectable) Source ID: rc-tabs-2-tab-source
+													295 group (grupo)
+														296 tab item (elemento de la pestaña) (selectable) Commands ID: rc-tabs-2-tab-commands
+													297 group (grupo)
+														298 tab item (elemento de la pestaña) (selectable) Gestures ID: rc-tabs-2-tab-gestures
+													299 group (grupo)
+														300 tab item (elemento de la pestaña) (selectable) Recorder ID: rc-tabs-2-tab-recorder
+													301 group (grupo)
+														302 tab item (elemento de la pestaña) (selectable) Session Information ID: rc-tabs-2-tab-sessionInfo
+												303 pane (panel de pestaña) Source ID: rc-tabs-2-panel-source
+													304 image (gráfico)
+													305 text (texto) App Source
+													306 button (botón) Copy XML Source to Clipboard ID: btnSourceXML
+														307 image (gráfico)
+													308 button (botón) Download Source as .XML File ID: btnDownloadSourceXML
+														309 image (gráfico)
+													310 group (grupo) Collapse All Toggle Attributes Source Settings Search Source 0 ID: sourceContainer
+														312 group (grupo)
+															382 button (botón) Collapse All ID: btnCollapseAll
+																383 image (gráfico)
+															384 button (botón) Toggle Attributes ID: btnToggleAttrs
+																385 image (gráfico)
+															386 button (botón) Source Settings
+																387 image (gráfico)
+															388 group (grupo)
+																389 image (gráfico)
+																390 text field (editar) (settable, string) Search Source Description: Search Source
+															391 text (texto) 0
+															392 tree (árbol)
+																393 tree item (elemento del árbol) (selectable) caret-down <android.widget.FrameLayout>
+																	394 group (grupo)
+																		395 image (gráfico) caret-down
+																	396 group (grupo)
+																397 tree item (elemento del árbol) (selectable) caret-down <android.widget.LinearLayout>
+																	398 group (grupo)
+																		399 image (gráfico) caret-down
+																	400 group (grupo)
+																410 tree item (elemento del árbol) (selectable) caret-down <android.widget.FrameLayout>
+																	411 group (grupo)
+																		412 image (gráfico) caret-down
+																	413 group (grupo)
+																414 tree item (elemento del árbol) (selectable) caret-down <android.widget.LinearLayout resource-id="com.saucelabs.mydemoapp.android:id/action_bar_root">
+																	415 group (grupo)
+																		416 image (gráfico) caret-down
+																	417 group (grupo)
+																418 tree item (elemento del árbol) (selectable) caret-down <android.widget.FrameLayout resource-id="android:id/content">
+																	419 group (grupo)
+																		420 image (gráfico) caret-down
+																	421 group (grupo)
+																422 tree item (elemento del árbol) (selectable) caret-down <androidx.drawerlayout.widget.DrawerLayout resource-id="com.saucelabs.mydemoapp.android:id/container">
+																	423 group (grupo)
+																		424 image (gráfico) caret-down
+																	425 group (grupo)
+																426 tree item (elemento del árbol) (selectable) caret-down <android.view.ViewGroup>
+																	427 group (grupo)
+																		428 image (gráfico) caret-down
+																	429 group (grupo)
+																430 tree item (elemento del árbol) (selectable) caret-down <android.view.ViewGroup resource-id="com.saucelabs.mydemoapp.android:id/header">
+																	431 group (grupo)
+																		432 image (gráfico) caret-down
+																	433 group (grupo)
+																434 tree item (elemento del árbol) (selectable) caret-down <android.widget.FrameLayout content-desc="Container for fragments" resource-id="com.saucelabs.mydemoapp.android:id/fragment_container">
+																	435 group (grupo)
+																		436 image (gráfico) caret-down
+																	437 group (grupo)
+																438 tree item (elemento del árbol) (selectable) caret-down <android.view.ViewGroup>
+																	439 group (grupo)
+																		440 image (gráfico) caret-down
+																	441 group (grupo)
+																442 tree item (elemento del árbol) (selectable) <android.widget.TextView text="Products" content-desc="title" resource-id="com.saucelabs.mydemoapp.android:id/productTV">
+																	443 group (grupo)
+																444 tree item (elemento del árbol) (selectable) caret-down <android.widget.ScrollView content-desc="Scrollview manages views in given screen size" resource-id="com.saucelabs.mydemoapp.android:id/scrollView">
+																	445 group (grupo)
+																		446 image (gráfico) caret-down
+																	447 group (grupo)
+																448 tree item (elemento del árbol) (selectable) caret-down <android.view.ViewGroup>
+																	449 group (grupo)
+																		450 image (gráfico) caret-down
+																	451 group (grupo)
+																452 tree item (elemento del árbol) (selectable) caret-down <androidx.recyclerview.widget.RecyclerView content-desc="Displays all products of catalog" resource-id="com.saucelabs.mydemoapp.android:id/productRV">
+																	453 group (grupo)
+																		454 image (gráfico) caret-down
+																	455 group (grupo)
+																456 tree item (elemento del árbol) (selectable) caret-down <android.view.ViewGroup>
+																	457 group (grupo)
+																		458 image (gráfico) caret-down
+																	459 group (grupo)
+																460 tree item (elemento del árbol) (selectable) <android.widget.ImageView content-desc="Product Image" resource-id="com.saucelabs.mydemoapp.android:id/productIV">
+																	461 group (grupo)
+																462 tree item (elemento del árbol) (selectable) <android.widget.TextView text="Sauce Labs Backpack" content-desc="Product Title" resource-id="com.saucelabs.mydemoapp.android:id/titleTV">
+																	463 group (grupo)
+																464 tree item (elemento del árbol) (selectable) <android.widget.TextView text="$ 29.99" content-desc="Product Price" resource-id="com.saucelabs.mydemoapp.android:id/priceTV">
+																	465 group (grupo)
+																466 tree item (elemento del árbol) (selectable) caret-down <android.view.ViewGroup resource-id="com.saucelabs.mydemoapp.android:id/rattingV">
+																	467 group (grupo)
+																		468 image (gráfico) caret-down
+																	469 group (grupo)
+																470 tree item (elemento del árbol) (selectable) caret-down <android.view.ViewGroup>
+																	471 group (grupo)
+																		472 image (gráfico) caret-down
+																	473 group (grupo)
+																474 tree item (elemento del árbol) (selectable) caret-down <android.view.ViewGroup>
+																	475 group (grupo)
+																		476 image (gráfico) caret-down
+																	477 group (grupo)
+																478 tree item (elemento del árbol) (selectable) caret-down <android.view.ViewGroup>
+																	479 group (grupo)
+																		480 image (gráfico) caret-down
+																	481 group (grupo)
+																401 tree item (elemento del árbol) (selectable) <android.view.View resource-id="android:id/navigationBarBackground">
+																	402 group (grupo)
+													482 separator (separador)
+													483 button (botón) Toggle start panel
+														484 image (gráfico) left
+													485 button (botón) Toggle end panel
+														486 image (gráfico) right
+													487 image (gráfico)
+													488 text (texto) Selected Element
+													489 button (botón) Copy Attributes to Clipboard ID: btnCopyAttributes
+														490 image (gráfico)
+													491 button (botón) Download Screenshot ID: btnDownloadElemScreenshot
+														492 image (gráfico)
+													493 button (botón) Tap ID: btnTapElement
+														664 image (gráfico)
+													495 group (grupo)
+														496 text field (editar) (settable, string) Enter Keys to Send Description: Enter Keys to Send
+													497 button (botón) Send Keys ID: btnSendKeysToElement
+														498 image (gráfico)
+													499 button (botón) Clear ID: btnClearElement
+														500 image (gráfico)
+													501 button (botón) Get Timing ID: btnGetTiming
+														502 image (gráfico)
+													503 group (grupo)
+														504 group (grupo)
+															505 table (tabla)
+																506 data item (fila)
+																	507 data item (encabezado de columna) Find By
+																	508 data item (encabezado de columna) Selector
+																509 data item (fila)
+																	510 data item (elemento) -android class chain (docs)
+																		511 hyperlink (vínculo) (docs)
+																	512 data item (elemento) **/android.widget.TextView[`text == "Sauce Labs Backpack"`]
+																		513 group (grupo)
+																514 data item (fila)
+																	515 data item (elemento) -android predicate string (docs)
+																		516 hyperlink (vínculo) (docs)
+																	517 data item (elemento) text == "Sauce Labs Backpack"
+																		518 group (grupo)
+																519 data item (fila)
+																	520 data item (elemento) -android uiautomator (docs)
+																		521 hyperlink (vínculo) (docs)
+																	522 data item (elemento) new UiSelector().text("Sauce Labs Backpack")
+																		523 group (grupo)
+																524 data item (fila)
+																	525 data item (elemento) xpath
+																	526 data item (elemento) //android.widget.TextView[@content-desc="Product Title" and @text="Sauce Labs Backpack"]
+																		527 group (grupo)
+													528 group (grupo)
+														529 table (tabla)
+															530 data item (fila)
+																531 data item (encabezado de columna) Box Model
+															532 data item (fila)
+																533 data item (elemento) 245 34 (35, 734) (280, 734) (157.5, 751) (35, 768) (280, 768)
+													534 group (grupo)
+														535 table (tabla)
+															536 data item (fila)
+																537 data item (encabezado de columna) Attribute
+																538 data item (encabezado de columna) Value
+															539 data item (fila)
+																540 data item (elemento) elementId
+																541 data item (elemento) 00000000-0000-0075-ffff-ffff0000005d
+																	542 group (grupo)
+															544 data item (fila)
+																545 data item (elemento) index
+																546 data item (elemento) 1
+																	547 group (grupo)
+															548 data item (fila)
+																549 data item (elemento) package
+																550 data item (elemento) com.saucelabs.mydemoapp.android
+																	551 group (grupo)
+															552 data item (fila)
+																553 data item (elemento) class
+																554 data item (elemento) android.widget.TextView
+																	555 group (grupo)
+															556 data item (fila)
+																557 data item (elemento) text
+																558 data item (elemento) Sauce Labs Backpack
+																	559 group (grupo)
+															560 data item (fila)
+																561 data item (elemento) content-desc
+																562 data item (elemento) Product Title
+																	563 group (grupo)
+															564 data item (fila)
+																565 data item (elemento) resource-id
+																566 data item (elemento) com.saucelabs.mydemoapp.android:id/titleTV
+																	567 group (grupo)
+															568 data item (fila)
+																569 data item (elemento) checkable
+																570 data item (elemento) false
+																	571 group (grupo)
+															572 data item (fila)
+																573 data item (elemento) checked
+																574 data item (elemento) false
+																	575 group (grupo)
+															576 data item (fila)
+																577 data item (elemento) clickable
+																578 data item (elemento) false
+																	579 group (grupo)
+															580 data item (fila)
+																581 data item (elemento) enabled
+																582 data item (elemento) true
+																	583 group (grupo)
+															584 data item (fila)
+																585 data item (elemento) focusable
+																586 data item (elemento) false
+																	587 group (grupo)
+															588 data item (fila)
+																589 data item (elemento) focused
+																590 data item (elemento) false
+																	591 group (grupo)
+															592 data item (fila)
+																593 data item (elemento) long-clickable
+																594 data item (elemento) false
+																	595 group (grupo)
+															596 data item (fila)
+																597 data item (elemento) password
+																598 data item (elemento) false
+																	599 group (grupo)
+															600 data item (fila)
+																601 data item (elemento) scrollable
+																602 data item (elemento) false
+																	603 group (grupo)
+															604 data item (fila)
+																605 data item (elemento) selected
+																606 data item (elemento) false
+																	607 group (grupo)
+															608 data item (fila)
+																609 data item (elemento) bounds
+																610 data item (elemento) [35,734][280,768]
+																	611 group (grupo)
+															612 data item (fila)
+																613 data item (elemento) displayed
+																614 data item (elemento) true
+																	615 group (grupo)
+															616 data item (fila)
+																617 data item (elemento) a11y-important
+																618 data item (elemento) true
+																	619 group (grupo)
+															620 data item (fila)
+																621 data item (elemento) screen-reader-focusable
+																622 data item (elemento) false
+																	623 group (grupo)
+															624 data item (fila)
+																625 data item (elemento) drawing-order
+																626 data item (elemento) 2
+																	627 group (grupo)
+															628 data item (fila)
+																629 data item (elemento) showing-hint
+																630 data item (elemento) false
+																	631 group (grupo)
+															632 data item (fila)
+																633 data item (elemento) text-entry-key
+																634 data item (elemento) false
+																	635 group (grupo)
+															636 data item (fila)
+																637 data item (elemento) dismissable
+																638 data item (elemento) false
+																	639 group (grupo)
+															640 data item (fila)
+																641 data item (elemento) a11y-focused
+																642 data item (elemento) false
+																	643 group (grupo)
+															644 data item (fila)
+																645 data item (elemento) heading
+																646 data item (elemento) false
+																	647 group (grupo)
+															648 data item (fila)
+																649 data item (elemento) live-region
+																650 data item (elemento) 0
+																	651 group (grupo)
+															652 data item (fila)
+																653 data item (elemento) context-clickable
+																654 data item (elemento) false
+																	655 group (grupo)
+															656 data item (fila)
+																657 data item (elemento) content-invalid
+																658 data item (elemento) false
+																	659 group (grupo)
+															660 data item (fila)
+																661 data item (elemento) window-id
+																662 data item (elemento) 117
+																	663 group (grupo)
+											404 group (grupo)
+								15 pane (región)
+
+Document text: ```
+￼
+```

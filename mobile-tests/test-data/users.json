@@ -1,0 +1,16 @@
+{
+  "valid": {
+    "username": "bod@example.com",
+    "password": "10203040"
+  },
+  "empty_password": {
+    "username": "bod@example.com",
+    "password": "",
+    "expected_error": "Enter Password"
+  },
+  "wrong_password": {
+    "username": "bod@example.com",
+    "password": "incorrecta",
+    "expected_error": "Invalid username or password"
+  }
+}
