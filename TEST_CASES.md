@@ -20,7 +20,7 @@ El carrito altera el estado de una compra: un error afecta directamente la inten
 Estados HTTP y contratos protegen las integraciones frente a respuestas incompatibles o errores mal tratados.
 Navegación, paginación y latencia completan la experiencia; su prioridad media no elimina su validación obligatoria.
 
-TC-02 se concretó con contraseña vacía después de inspeccionar la APK: se observó que la contraseña incorrecta no vacía se acepta. El hallazgo se conserva en `docs/HALLAZGOS.md`. Las funciones `test_tc01_*` a `test_tc10_*` proporcionan trazabilidad directa entre esta matriz y la ejecución.
+TC-02 se concretó con contraseña vacía después de inspeccionar la APK: en la APK oficial se observó que la contraseña incorrecta no vacía se aceptaba. La versión corregida 2.3.0-qa.1 la rechaza; ese cambio se comprueba en la regresión adicional. El hallazgo se conserva en `docs/HALLAZGOS.md`. Las funciones `test_tc01_*` a `test_tc10_*` proporcionan trazabilidad directa entre esta matriz y la ejecución.
 
 ## Regresion de la app corregida
 

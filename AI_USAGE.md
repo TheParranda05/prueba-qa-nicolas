@@ -1,6 +1,8 @@
 # Uso de IA durante el proyecto
 
-Usé ChatGPT/Codex como apoyo para preparar el proyecto. La ayuda incluyó generar y ajustar código de pruebas, configurar el entorno, revisar errores y organizar la documentación. Las propuestas se contrastaron con la aplicación y con ejecuciones de las pruebas.
+Recorrí la aplicación, señalé problemas como el de la maleta que no cambiaba a azul y grabé la sustentación mostrando el funcionamiento de la app y la explicación del proyecto.
+
+Usé ChatGPT y Codex para generar y ajustar código de pruebas, configurar el entorno, revisar errores y preparar la documentación. También recibí ayuda para modificar la app y preparar las fotos azul y gris de la maleta. Las propuestas se comprobaron con ejecuciones de las pruebas. Esta bitácora distingue ese apoyo de mi recorrido de la app y de la sustentación que grabé.
 
 ## Dos ejemplos de las consultas utilizadas
 
@@ -27,7 +29,7 @@ La prueba TC-03 comprueba que se abra el detalle y que el nombre coincida. Ese c
 ## Otros ajustes realizados
 
 - La revisión de Python se cambió para ejecutar el intérprete, porque encontrar un alias en Windows no garantizaba que funcionara.
-- El caso negativo de acceso usa contraseña vacía. Durante la exploración, la app de demostración aceptó la contraseña incorrecta no vacía probada; ese comportamiento quedó documentado en HALLAZGOS.md.
+- El caso negativo de acceso usa contraseña vacía. Durante la exploración de la APK oficial, se aceptó la contraseña incorrecta no vacía probada; ese comportamiento quedó documentado en HALLAZGOS.md. La versión corregida 2.3.0-qa.1 la rechaza y tiene una comprobación adicional para ese caso.
 - En Kafka se cambió el cliente por confluent-kafka y se limitó el tiempo de espera. La prueba comprobó el mensaje mediante su identificador y contenido.
 
 ## Resultados de la revisión para el video
@@ -36,7 +38,7 @@ La ejecución nueva desde el proyecto instalado en el escritorio aprobó once pr
 
 Para preparar la grabación se añadieron accesos de preparación, ejecución y reporte, y un guion con capturas. También se ajustó el arranque de Kafka para comprobar el puerto antes de preparar otro broker.
 
-El repositorio público, la ejecución de CI en remoto y el video se completan con las cuentas y la grabación del candidato.
+El repositorio ya está publicado y las pruebas API y Kafka aprobaron en GitHub Actions. El video grabado está en la carpeta compartida; los enlaces están en ENLACES.md del repositorio y Enlaces.txt de la entrega.
 
 ## Correcciones posteriores de la app
 
