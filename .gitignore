@@ -26,3 +26,4 @@ docs/RESULTADOS_ACTUALES.md
 app-android/.gradle/
 app-android/**/build/
 app-android/local.properties
+!apps/my-demo-app.apk

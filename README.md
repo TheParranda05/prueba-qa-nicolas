@@ -91,7 +91,7 @@ La version modificada 2.3.0-qa.1 aprobo 11 casos principales (4 Android, 6 API y
 
 Los resultados anteriores de la app oficial y la comprobacion previa del teclado se conservan como antecedentes. CAMBIOS_APP.md identifica cada cambio. Para la app modificada se incluye APK y fuente; requiere JDK 17 para reconstruir Android. El JDK 25 del entorno anterior sigue utilizandose para Kafka.
 
-El video con rostro se incluye en Video/Sustentacion_QA_Nicolas.mp4. El repositorio publico y los enlaces compartidos quedan por completar con las cuentas del candidato.
+El video con rostro se incluye en Video/Sustentacion_QA_Nicolas.mp4 dentro de la entrega ZIP. Repositorio publico: https://github.com/TheParranda05/prueba-qa-nicolas . La subida de los materiales a Drive esta pendiente por falta de espacio en la cuenta.
 
 ## Organización y decisiones
 
@@ -109,7 +109,7 @@ El mapeo de Inspector y sus cuatro capturas están en docs/SELECTORES.md y docs/
 
 ## CI y publicación
 
-.github/workflows/api.yml prepara las pruebas API y Kafka en GitHub Actions. El código está preparado para publicarse. La ejecución remota de Actions queda por comprobar después de crear el repositorio.
+.github/workflows/api.yml prepara las pruebas API y Kafka en GitHub Actions. El codigo esta publicado en https://github.com/TheParranda05/prueba-qa-nicolas . La ejecucion remota de Actions se consulta en la pestana Actions del repositorio.
 
 ## Referencias
 
@@ -117,3 +117,4 @@ El mapeo de Inspector y sus cuatro capturas están en docs/SELECTORES.md y docs/
 - Appium: https://appium.io/docs/en/3.0/quickstart/requirements/
 - DummyJSON: https://dummyjson.com/docs/products
 - Kafka: https://kafka.apache.org/41/getting-started/quickstart/
+
