@@ -91,7 +91,7 @@ La version modificada 2.3.0-qa.1 aprobo 11 casos principales (4 Android, 6 API y
 
 Los resultados anteriores de la app oficial y la comprobacion previa del teclado se conservan como antecedentes. CAMBIOS_APP.md identifica cada cambio. Para la app modificada se incluye APK y fuente; requiere JDK 17 para reconstruir Android. El JDK 25 del entorno anterior sigue utilizandose para Kafka.
 
-El video con rostro se incluye en Video/Sustentacion_QA_Nicolas.mp4 dentro de la entrega ZIP. Repositorio publico: https://github.com/TheParranda05/prueba-qa-nicolas . La subida de los materiales a Drive esta pendiente por falta de espacio en la cuenta.
+El video con rostro se incluye en Video/Sustentacion_QA_Nicolas.mp4 dentro de la entrega ZIP. Repositorio publico: https://github.com/TheParranda05/prueba-qa-nicolas . Carpeta de entrega: https://drive.google.com/drive/folders/1P1h0CUso4pMzS4ITrLEyAjGR9F45YppH . Video: https://drive.google.com/file/d/1iJPO5tOK9zAjS_1pYfCC-lcIBqFA6oIO/view .
 
 ## Organización y decisiones
 
