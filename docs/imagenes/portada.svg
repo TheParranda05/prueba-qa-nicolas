@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="420" viewBox="0 0 1440 420" role="img" aria-labelledby="title desc">
+  <title id="title">Automatización QA — Nicolás Parra</title>
+  <desc id="desc">Proyecto de pruebas Android, API y eventos con Appium, Pytest y Kafka.</desc>
+  <rect width="1440" height="420" rx="22" fill="#101b2b"/>
+  <path d="M0 0H1440V7H0Z" fill="#39d5ac"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="68" y="82" fill="#64dfc0" font-size="17" font-weight="600" letter-spacing="3">PORTAFOLIO DE PRUEBAS DE SOFTWARE</text>
+    <text x="64" y="164" fill="#f4f7fb" font-size="62" font-weight="700">Automatización QA</text>
+    <text x="68" y="214" fill="#b9c9dc" font-size="25">Android, servicios API y eventos de telemetría.</text>
+    <text x="68" y="267" fill="#f4f7fb" font-size="23" font-weight="600">Nicolás Parra</text>
+    <rect x="68" y="313" width="119" height="39" rx="19" fill="#203649"/>
+    <text x="127" y="339" text-anchor="middle" fill="#d6e6f4" font-size="16">Python</text>
+    <rect x="199" y="313" width="128" height="39" rx="19" fill="#203649"/>
+    <text x="263" y="339" text-anchor="middle" fill="#d6e6f4" font-size="16">Appium</text>
+    <rect x="339" y="313" width="120" height="39" rx="19" fill="#203649"/>
+    <text x="399" y="339" text-anchor="middle" fill="#d6e6f4" font-size="16">Pytest</text>
+    <rect x="471" y="313" width="120" height="39" rx="19" fill="#203649"/>
+    <text x="531" y="339" text-anchor="middle" fill="#d6e6f4" font-size="16">Kafka</text>
+    <path d="M886 117V304" stroke="#3a566e" stroke-width="2"/>
+    <g fill="#182b3f" stroke="#314c64">
+      <rect x="925" y="58" width="439" height="88" rx="14"/>
+      <rect x="925" y="166" width="439" height="88" rx="14"/>
+      <rect x="925" y="274" width="439" height="88" rx="14"/>
+    </g>
+    <g fill="#39d5ac"><circle cx="886" cy="102" r="7"/><circle cx="886" cy="210" r="7"/><circle cx="886" cy="318" r="7"/></g>
+    <g stroke="#3a566e" stroke-width="2"><path d="M893 102H925"/><path d="M893 210H925"/><path d="M893 318H925"/></g>
+    <g fill="#f4f7fb" font-size="23" font-weight="600"><text x="956" y="95">Aplicación Android</text><text x="956" y="203">API y contratos</text><text x="956" y="311">Eventos Kafka</text></g>
+    <g fill="#a8bed3" font-size="18"><text x="956" y="124">Acceso, navegación y carrito</text><text x="956" y="232">HTTP, JSON Schema y tiempo</text><text x="956" y="340">Publicación y recepción de mensajes</text></g>
+  </g>
+</svg>

@@ -1,120 +1,158 @@
-# Prueba técnica QA Junior
+<p align="center">
+  <img src="docs/imagenes/portada.svg" alt="Automatización QA: Android, API y Kafka. Nicolás Parra." width="100%">
+</p>
 
-Esta copia usa la app modificada 2.3.0-qa.1. Consulta CAMBIOS_APP.md para conocer las correcciones, el origen y como reconstruirla. La APK verificada se incluye en apps/my-demo-app.apk. No corresponde al binario oficial sin cambios.
+<p align="center">
+  <a href="https://github.com/TheParranda05/prueba-qa-nicolas/actions/workflows/api.yml"><img src="https://github.com/TheParranda05/prueba-qa-nicolas/actions/workflows/api.yml/badge.svg" alt="Estado de las pruebas API y Kafka en GitHub Actions"></a>
+</p>
 
-Proyecto para comprobar una version corregida de SauceLabs My Demo App Android 2.3.0-qa.1 (28) y DummyJSON. La API elegida es un servicio de demostración independiente de la app móvil.
+<p align="center">
+  <a href="#el-proyecto">Proyecto</a> ·
+  <a href="#la-app-en-funcionamiento">Capturas</a> ·
+  <a href="#resultados-comprobados">Resultados</a> ·
+  <a href="#ejecutarlo-en-tu-equipo">Instalación</a> ·
+  <a href="https://drive.google.com/file/d/1iJPO5tOK9zAjS_1pYfCC-lcIBqFA6oIO/view">Video</a>
+</p>
 
-Se usa Python con Pytest para ejecutar ambas capas. Appium y UiAutomator2 controlan Android; Requests realiza las peticiones API. Se eligieron porque permiten trabajar con una app nativa, separar las pantallas y compartir la ejecución y los reportes.
+# Pruebas Android, API y Kafka
 
-## Qué comprueba
+Proyecto de automatización para una prueba técnica de QA Junior. Comprueba el acceso, la navegación y el carrito de una app Android; valida respuestas y contratos de DummyJSON; y añade un caso de envío y recepción de telemetría con Kafka.
 
-- Android: acceso válido, contraseña vacía, abrir un producto y agregar una unidad al carrito.
-- API: consulta y cabecera, creación con datos nuevos, recurso inexistente, estructura JSON, respuesta menor de 1,5 segundos y paginación.
-- Extra Kafka: enviar una ubicación ficticia y comprobar el mensaje recibido.
+**Python y Pytest** ejecutan las pruebas. **Appium y UiAutomator2** controlan Android, **Requests** consulta la API y **confluent-kafka** verifica los eventos.
 
-Los diez casos obligatorios y su prioridad están en TEST_CASES.md. AI_USAGE.md registra el apoyo de IA y las correcciones realizadas.
+## El proyecto
 
-## Requisitos
+| Capa | Qué se comprueba | Herramientas |
+| :--- | :--- | :--- |
+| Android | Acceso válido, contraseña vacía, detalle del producto y carrito | Appium, UiAutomator2, Page Object Model |
+| API | GET, POST con datos nuevos, 404, JSON Schema, latencia y paginación | Requests, Pytest, JSON Schema |
+| Eventos | Mensaje completo, estructura e identificador de la ejecución | Apache Kafka, confluent-kafka |
+| Integración continua | Ejecución de API y Kafka en cada push | GitHub Actions |
 
-Windows, Python 3.12+, Node.js compatible con Appium 3, JDK 17+ y Android Studio con SDK Platform-Tools, Command-line Tools, Emulator e imagen API 36 Google Play x86_64.
+Se priorizaron el acceso y el carrito por su impacto directo en el usuario. La matriz completa y las prioridades están en [TEST_CASES.md](TEST_CASES.md).
 
-Versiones usadas en este PC: Python 3.12.14, Pytest 9.2.0, Node 24.18.1, npm 11.16.0, JDK 25.0.3, Appium 3.9.1, UiAutomator2 6.9.3 y cliente Appium Python 5.3.1. Las dependencias están fijadas en requirements-lock.txt y package-lock.json.
+## La app en funcionamiento
 
-ANDROID_HOME debe apuntar al SDK. Si está vacío, scripts/environment.ps1 usa %LOCALAPPDATA%\Android\Sdk. Si JAVA_HOME está vacío, usa el JDK incluido en Android Studio. Solo cambia las variables del proceso, no las de Windows de forma permanente.
+Capturas reales tomadas durante las pruebas de la versión corregida. Puedes abrir cada imagen para verla completa.
 
-## Instalar
+<table>
+  <tr>
+    <th>1. Catálogo</th>
+    <th>2. Selección de color</th>
+    <th>3. Producto en el carrito</th>
+  </tr>
+  <tr>
+    <td><a href="docs/imagenes/catalogo.png"><img src="docs/imagenes/catalogo.png" width="235" alt="Catálogo de productos de la aplicación Android"></a></td>
+    <td><a href="docs/imagenes/detalle-azul.png"><img src="docs/imagenes/detalle-azul.png" width="235" alt="Maleta azul tras elegir el selector azul"></a></td>
+    <td><a href="docs/imagenes/carrito-azul.png"><img src="docs/imagenes/carrito-azul.png" width="235" alt="Carrito con una unidad de la maleta y su foto azul"></a></td>
+  </tr>
+  <tr>
+    <td>Seleccionar el producto por su nombre.</td>
+    <td>Comprobar que la foto cambie con el color.</td>
+    <td>Verificar nombre, color y cantidad.</td>
+  </tr>
+</table>
 
-Abrir PowerShell en esta carpeta, donde están README.md y scripts:
+Un fallo encontrado durante el recorrido fue que elegir azul solo cambiaba el selector y dejaba la foto negra. La corrección actualiza la foto y conserva el color en el carrito. Este comportamiento tiene una prueba adicional.
 
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup.ps1
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\doctor.ps1
+> **Versión evaluada:** esta entrega usa una app modificada, **2.3.0-qa.1**, basada en SauceLabs My Demo App 2.3.0. El origen, las correcciones y la compilación están documentados en [CAMBIOS_APP.md](CAMBIOS_APP.md). Las fotos azul y gris se prepararon con asistencia de IA, descrita en [AI_USAGE.md](AI_USAGE.md).
+
+## Resultados comprobados
+
+| Ejecución local | Android | API | Kafka | Resultado |
+| :--- | ---: | ---: | ---: | :--- |
+| Suite principal | 4 | 6 | 1 | **11 aprobadas** |
+| Regresión de correcciones | 9 | — | — | **9 aprobadas** |
+
+Son **20 comprobaciones aprobadas en dos ejecuciones separadas**, realizadas el 14 de diciembre de 2026. La suite principal tardó 62,353 s. TC-09 midió **0,3179 s**, con un límite estricto de menos de 1,5 s. Estas cifras corresponden a esa ejecución; dependen del entorno y de la conexión.
+
+- [Carpeta de entrega y reportes](https://drive.google.com/drive/folders/1P1h0CUso4pMzS4ITrLEyAjGR9F45YppH): XML, HTML y evidencias en `Documentos_y_resultados.zip`.
+- [Video de sustentación](https://drive.google.com/file/d/1iJPO5tOK9zAjS_1pYfCC-lcIBqFA6oIO/view): recorrido de la app y explicación del proyecto.
+- [GitHub Actions](https://github.com/TheParranda05/prueba-qa-nicolas/actions): resultados de API y Kafka, con sus reportes descargables.
+
+<details>
+<summary><strong>Ver un flujo de prueba paso a paso</strong></summary>
+
+### Agregar una unidad al carrito
+
+![Flujo real de TC-04: carrito vacío, detalle, agregar una unidad y comprobar el contenido](docs/flujos/04-carrito.png)
+
+La prueba comprueba el estado inicial, la acción y el resultado. Cada caso móvil crea su propia sesión para ejecutarse de forma independiente.
+
+[Acceso válido](docs/flujos/01-login-exitoso.png) · [Contraseña vacía](docs/flujos/02-login-rechazado.png) · [Navegación](docs/flujos/03-navegacion.png) · [Casos API](docs/flujos/05-api.png) · [Kafka](docs/flujos/07-kafka.png)
+
+</details>
+
+## Cómo está organizado
+
+```mermaid
+flowchart LR
+    P[Pytest] --> M[Page Objects]
+    M --> A[Appium / UiAutomator2]
+    A --> E[App Android]
+    P --> R[Requests / JSON Schema]
+    R --> D[DummyJSON]
+    P --> K[Productor y consumidor]
+    K --> B[Kafka]
+    P --> H[Reportes HTML y XML]
 ```
 
-Si Python está fuera de PATH, añadir `-Python 'C:\ruta\python.exe'` al comando de setup. El script crea una .venv propia, instala las dependencias, prepara .env y verifica el SHA256 de la APK corregida incluida. No se transportan entornos virtuales ni node_modules entre equipos.
-
-## Android
-
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\start-lab.ps1
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\run-tests.ps1 -Suite mobile
+```text
+mobile-tests/    Pantallas, datos y pruebas Android
+api-tests/       Pruebas HTTP, datos y contratos JSON
+event-tests/     Prueba de telemetría con Kafka
+config/          Configuración y variables de entorno
+scripts/         Instalación, entorno y ejecución
+docs/            Selectores, hallazgos, flujos y capturas
+app-android/     Código de la app modificada
+apps/            APK verificada y su SHA256
 ```
 
-Esperar Ready antes de ejecutar. Se crea un AVD aislado llamado QA_AVL en .android/avd. Se configura el teclado físico para poder escribir desde el computador después de enfocar un campo. Cerrar la sesión de Appium Inspector antes de ejecutar Pytest.
+Las pruebas usan datos externos, selectores por `accessibilityId` o `resource-id` y esperas explícitas. El acceso se confirma con `Log Out`, porque el catálogo también puede abrirse sin iniciar sesión. En DummyJSON se valida la respuesta de creación: el servicio simula el POST y no guarda el producto para consultas posteriores.
 
-Alternativa preparada para un teléfono Android con depuración USB autorizada:
+## Ejecutarlo en tu equipo
+
+**Requisitos:** Windows, Python 3.12+, Node compatible con Appium 3, JDK 17+ y Android Studio con SDK e imagen API 36. Para reconstruir la app Android se necesita **JDK 17**.
 
 ```powershell
-.\scripts\start-lab.ps1 -PhysicalDevice -Udid ID_REAL_DEL_TELEFONO
+git clone https://github.com/TheParranda05/prueba-qa-nicolas.git
+cd prueba-qa-nicolas
+
+# Instalar dependencias y comprobar el entorno
+.\scripts\setup.ps1
+.\scripts\doctor.ps1
+
+# Ejecutar API
+.\scripts\run-tests.ps1 -Suite api
+
+# Preparar Android y ejecutar los cuatro flujos principales
+.\scripts\start-lab.ps1
 .\scripts\run-tests.ps1 -Suite mobile
 ```
 
-La validación realizada fue con emulador; la alternativa de teléfono no se ha ejecutado aquí.
-
-## API y suites combinadas
-
-```powershell
-.\scripts\run-tests.ps1 -Suite api
-.\scripts\run-tests.ps1 -Suite all
-.\scripts\run-tests.ps1 -Suite checks
-```
-
-all ejecuta los diez casos obligatorios. checks ejecuta tres controles auxiliares y no cuenta como prueba funcional. Un caso se puede ejecutar solo:
-
-```powershell
-.\.venv\Scripts\python.exe -m pytest mobile-tests/specs -k tc04 -v
-```
-
-## Kafka opcional
+Para ejecutar las tres capas y después las correcciones:
 
 ```powershell
 .\scripts\start-kafka.ps1
-.\scripts\run-tests.ps1 -Suite event
 .\scripts\run-tests.ps1 -Suite full
+.\scripts\run-tests.ps1 -Suite correcciones
 ```
 
-full ejecuta once casos. El broker local usa Apache Kafka 4.1.2 y Java; el cliente es confluent-kafka 2.12.0. La descarga verifica SHA512 y abre los puertos 19092 y 19093 solo en localhost.
+Los reportes nuevos se generan en `reports/`. Cierra la sesión de Appium Inspector antes de ejecutar los casos móviles.
 
-También se incluye docker-compose.yml:
+[Guía de instalación completa](docs/INSTALACION.md) — versiones usadas, variables, comandos de PowerShell, teléfono físico y alternativa Docker.
 
-```powershell
-docker compose up -d --wait
-.\scripts\run-tests.ps1 -Suite event
-docker compose down
-```
+## Documentación
 
-La prueba observada usó el broker Java. Compose se revisó sintácticamente, pero no se ejecutó con Docker. No iniciar dos brokers en el mismo puerto.
+| Archivo | Contenido |
+| :--- | :--- |
+| [TEST_CASES.md](TEST_CASES.md) | Casos, resultados esperados y prioridades |
+| [AI_USAGE.md](AI_USAGE.md) | Participación, apoyo de IA, prompts y una propuesta que hubo que corregir |
+| [CAMBIOS_APP.md](CAMBIOS_APP.md) | Correcciones de la app y cómo reconstruirla |
+| [SELECTORES.md](docs/SELECTORES.md) | Mapeo de elementos con Appium Inspector |
+| [HALLAZGOS.md](docs/HALLAZGOS.md) | Fallos encontrados y contexto de las revisiones |
+| [ENLACES.md](ENLACES.md) | Video, carpeta compartida y CI |
 
-## Resultados y estado de esta entrega
+---
 
-La version modificada 2.3.0-qa.1 aprobo 11 casos principales (4 Android, 6 API y 1 Kafka) en 62.353 segundos. Inicio registrado: 2026-12-14T15:36:23.198457-05:00. TC-09: 0.3179 segundos, limite menor de 1,5 s. Ademas aprobaron nueve comprobaciones de regresion en una ejecucion separada. Los reportes estan en Resultados/resultado_general y Resultados/correcciones.
-
-Los resultados anteriores de la app oficial y la comprobacion previa del teclado se conservan como antecedentes. CAMBIOS_APP.md identifica cada cambio. Para la app modificada se incluye APK y fuente; requiere JDK 17 para reconstruir Android. El JDK 25 del entorno anterior sigue utilizandose para Kafka.
-
-El video con rostro se incluye en Video/Sustentacion_QA_Nicolas.mp4 dentro de la entrega ZIP. Repositorio publico: https://github.com/TheParranda05/prueba-qa-nicolas . Carpeta de entrega: https://drive.google.com/drive/folders/1P1h0CUso4pMzS4ITrLEyAjGR9F45YppH . Video: https://drive.google.com/file/d/1iJPO5tOK9zAjS_1pYfCC-lcIBqFA6oIO/view .
-
-## Organización y decisiones
-
-- mobile-tests/specs contiene los escenarios; page-objects concentra los controles de cada pantalla.
-- Los datos están en JSON y la configuración en config/settings.py y .env.example.
-- Cada prueba móvil tiene una sesión independiente, con cierre en finally.
-- Se usan accessibility id, resource-id y esperas explícitas. No hay XPath absoluto ni pausas fijas en los tests.
-- El catálogo puede verse sin sesión: el acceso válido exige además Log Out visible.
-- La contraseña incorrecta no vacía explorada fue aceptada por la app. Se documenta el hallazgo y se usa el negativo de contraseña vacía permitido por el enunciado.
-- DummyJSON simula la creación sin persistencia: se comprueba la respuesta POST, no un GET posterior.
-- El tiempo se mide durante la petición completa y se exige estrictamente menos de 1,5 segundos.
-- Kafka usa un identificador único para reconocer el mensaje de esta ejecución.
-
-El mapeo de Inspector y sus cuatro capturas están en docs/SELECTORES.md y docs/evidencias. Los flujos explicativos están en docs/flujos.
-
-## CI y publicación
-
-.github/workflows/api.yml prepara las pruebas API y Kafka en GitHub Actions. El codigo esta publicado en https://github.com/TheParranda05/prueba-qa-nicolas . La ejecucion remota de Actions se consulta en la pestana Actions del repositorio.
-
-## Referencias
-
-- APK oficial: https://github.com/saucelabs/my-demo-app-android/releases/tag/2.3.0
-- Appium: https://appium.io/docs/en/3.0/quickstart/requirements/
-- DummyJSON: https://dummyjson.com/docs/products
-- Kafka: https://kafka.apache.org/41/getting-started/quickstart/
-
+Proyecto presentado por **Nicolás Parra** como parte de una prueba técnica de QA Junior. El uso de ChatGPT y Codex está documentado en la bitácora.
